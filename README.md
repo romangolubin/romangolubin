@@ -1,16 +1,24 @@
-## Hi there 👋
+# Roman Golubin
 
-<!--
-**romangolubin/romangolubin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer · C++ Systems · AI & Automation**
 
-Here are some ideas to get you started:
+I build software with a focus on systems programming, practical automation and AI integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering focus
+
+- C++ and C# application development
+- Software architecture and systems programming
+- AI integrations and workflow automation
+- Web development and digital products
+
+## Currently building
+
+[Nicromis](https://nicromis.ru) — software development and business automation.
+
+## Technology stack
+
+`C++` · `C#` · `C` · `CMake` · `SQLite` · `Git` · `Unity` · `LLM APIs`
+
+## Connect
+
+[Website — nicromis.ru](https://nicromis.ru)
